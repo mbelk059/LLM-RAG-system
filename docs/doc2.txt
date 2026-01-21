@@ -1,0 +1,1 @@
+Ollama allows running local LLMs on your computer without sending data to the cloud.
